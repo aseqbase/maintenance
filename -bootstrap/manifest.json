@@ -1,0 +1,10 @@
+{
+    "Image":"glob",
+    "Name":"Maintenance",
+    "Description":"To add a Maintenance webpage",
+    "Access": 900000000,
+    "Reference": "aseqbase/maintenance",
+    "PreInstalls": [],
+    "PostInstalls": [],
+    "MetaData":[]
+}
