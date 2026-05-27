@@ -1,5 +1,5 @@
 {
-    "name":"Maintenance",
+    "name":"aseqbase/maintenance",
     "description":"To add a Maintenance webpage",
     "type": "package",
     "license": "GPL-3.0-only",
